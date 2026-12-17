@@ -1,0 +1,14 @@
+# Built place files (made by `rojo build`)
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# Editor and OS junk
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+roblox.yml
+
+# Rojo downloaded into the project folder
+rojo.exe
